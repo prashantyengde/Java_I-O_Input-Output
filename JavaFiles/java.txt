@@ -1,0 +1,10 @@
+A
+JAVA
+A
+true
+44.5
+65
+Java
+A
+a
+alien
